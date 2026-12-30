@@ -1,13 +1,13 @@
 {% set name = "sos-matlab" %}
-{% set version = "0.20.2" %}
+{% set version = "0.20.5" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.io/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 2e38311b87649be27338e8e59a8c29bdd58072237cee4fc0f33d700d0e8372c4
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name | replace('-', '_') }}-{{ version }}.tar.gz
+  sha256: ad3247b4057aeebb47f5d6067d708eb0b205948c60451565ea3a27b2535d1f98
 
 build:
   noarch: python
